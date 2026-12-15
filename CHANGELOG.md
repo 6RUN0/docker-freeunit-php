@@ -10,6 +10,14 @@ release records the FreeUnit and PHP versions it ships.
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-16
+
+### Security
+
+- PHP 8.3, 8.4 and 8.5 images ship [FreeUnit 1.37.3-2](https://github.com/6RUN0/freeunit/releases/tag/1.37.3-2).
+  Check rewrite rules before upgrading: an empty or relative result returns
+  HTTP 500. The router no longer decodes variable values twice.
+
 ## [0.4.0] - 2026-11-10
 
 The image runs without root. Migration for a derived image or a deployment is
@@ -410,7 +418,8 @@ Initial public release. Bundles FreeUnit `1.35.5-build4` with PHP 8.3, 8.4, or
 - Documentation: `README.md` / `README.ru.md` (runtime API, security posture,
   upstream/fork split) and `CLAUDE.md` for repo guidance.
 
-[Unreleased]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.1.0...v0.2.0
