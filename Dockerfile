@@ -136,15 +136,15 @@ FROM php_image AS final_image
 ARG DEBIAN_FRONTEND=noninteractive
 ARG SUITE
 ARG PHP_VER
-ARG FREEUNIT_VERSION=1.37.3-2
-ARG FREEUNIT_RELEASE=1.37.3-2
+ARG FREEUNIT_VERSION=1.37.3-3
+ARG FREEUNIT_RELEASE=1.37.3-3
 # SHA256 of the release's SHA256SUMS file, pinned in version control as a trust
 # anchor. The .deb integrity check below verifies each package against
 # SHA256SUMS, but that file is fetched from the same release, so a release
 # compromise could replace both the .debs and their checksums. Pinning the
 # manifest digest here breaks that self-reference: tampering no longer passes,
 # because the expected value lives in this repo. Bump it with FREEUNIT_RELEASE.
-ARG FREEUNIT_SHA256SUMS_SHA256=eb28bd31b99476f7276735473be94827f80ceb0ad22ca8076c96c8a3f8fd4884
+ARG FREEUNIT_SHA256SUMS_SHA256=e4d4d03ceb9b2aa64064dfa8e4088749641561900ffbe34a89a5aa264bc8dd74
 ARG FREEUNIT_BASE_URL="https://github.com/6RUN0/freeunit/releases/download"
 # Brand identity, mirroring the upstream freeunit packaging vocabulary
 # (freeunit/pkg/deb/Makefile): BRAND is the dpkg/apt identity (asset/package

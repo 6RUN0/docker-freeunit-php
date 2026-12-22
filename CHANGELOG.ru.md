@@ -10,6 +10,14 @@
 
 ## [Не выпущено]
 
+## [0.4.2] - 2026-12-22
+
+### Изменено
+
+- Образы PHP 8.3, 8.4 и 8.5 содержат [FreeUnit 1.37.3-3](https://github.com/6RUN0/freeunit/releases/tag/1.37.3-3).
+  Если Unit не может создать PID-файл, он пишет ошибку в журнал и завершается
+  с кодом 1. Проверьте права пользователя Unit на запись в каталог PID-файла.
+
 ## [0.4.1] - 2026-12-16
 
 ### Безопасность
@@ -435,7 +443,8 @@
 - Документация: `README.md` / `README.ru.md` (runtime-API, модель безопасности,
   разделение апстрим/форк) и `CLAUDE.md` с указаниями по репозиторию.
 
-[Не выпущено]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.1...HEAD
+[Не выпущено]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.2.0...v0.3.0

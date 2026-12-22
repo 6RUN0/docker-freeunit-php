@@ -10,6 +10,14 @@ release records the FreeUnit and PHP versions it ships.
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-22
+
+### Changed
+
+- PHP 8.3, 8.4 and 8.5 images ship [FreeUnit 1.37.3-3](https://github.com/6RUN0/freeunit/releases/tag/1.37.3-3).
+  If Unit cannot create its PID file, it logs the error and exits with status 1.
+  Make sure the runtime user can write to the PID directory.
+
 ## [0.4.1] - 2026-12-16
 
 ### Security
@@ -418,7 +426,8 @@ Initial public release. Bundles FreeUnit `1.35.5-build4` with PHP 8.3, 8.4, or
 - Documentation: `README.md` / `README.ru.md` (runtime API, security posture,
   upstream/fork split) and `CLAUDE.md` for repo guidance.
 
-[Unreleased]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/6RUN0/docker-freeunit-php/compare/v0.2.0...v0.3.0
